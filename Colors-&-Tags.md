@@ -38,3 +38,8 @@ Atlantic Monthly
 * Tag: `#am`
 * Poem(s): 2
 * Color: `#D9007E`
+
+Letter by Susan Dickinson 
+* Tag: `#lSD`
+* Poem(s): 11
+* Color: `#ec008c`
