@@ -37,7 +37,7 @@ Bolts of Melody
 Atlantic Monthly 
 * Tag: `#am`
 * Poem(s): 1602
-* Color: `#D9007E`
+* Color: `#ff4dff`
 
 Letter to Susan Dickinson 
 * Tag: `#lSD`
